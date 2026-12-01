@@ -49,11 +49,11 @@
   <tr>
     <td width="65%" valign="middle">
       <ul>
-        <li>📱 <b>Mobile Engineering:</b> Crafting high-performance native Android experiences using <b>Kotlin, Jetpack Compose, and Clean Architecture</b>.</li>
-        <li>🤖 <b>AI & DevOps:</b> Architecting <b>MLOps pipelines, containerized environments (Docker), and Local-first LLM/RAG systems</b>.</li>
-        <li>💼 <b>Product Leadership:</b> Founder & Executive Director at <b>BeatsVibe Technologies</b>, driving EdTech & scalable solutions.</li>
-        <li>⚡ <b>Systems Backend:</b> Building robust CLI tools and backend microservices with <b>Go, Python, and Node.js</b>.</li>
-        <li>📫 <b>Collab & Connect:</b> Always open for open-source AI contributions. Hit me up on socials!</li>
+        <li><b>Mobile Engineering:</b> Crafting high-performance native Android experiences using <b>Kotlin, Jetpack Compose, and Clean Architecture</b>.</li>
+        <li><b>AI & DevOps:</b> Architecting <b>MLOps pipelines, containerized environments (Docker), and Local-first LLM/RAG systems</b>.</li>
+        <li><b>Product Leadership:</b> Founder & Executive Director at <b>BeatsVibe Technologies</b>, driving EdTech & scalable solutions.</li>
+        <li><b>Systems Backend:</b> Building robust CLI tools and backend microservices with <b>Go, Python, and Node.js</b>.</li>
+        <li><b>Collab & Connect:</b> Always open for open-source AI contributions. Hit me up on socials!</li>
       </ul>
     </td>
     <td width="35%" align="center" valign="middle">
